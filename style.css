@@ -14,7 +14,51 @@ h1{
     background: orange;
 }
 
+.header-top {
+  background-image: url("../pictures/carbonfiber.jpg");
+  background-size: cover;      /* stretch the picture to fill the box */
+  background-position: center;
+  padding: 10px 0;
+}
 
+/* Keeps the logo lined up with the page content instead of the far edge */
+.logo-link {
+  display: block;
+  max-width: 1100px;
+  margin: 0 auto;              /* centers the box */
+  padding: 0 20px;
+}
+
+.logo {
+  height: 60px;                /* width adjusts automatically */
+  display: block;
+}
+
+/* Orange navigation bar */
+.main-nav {
+  background: var(--orange-gradient);
+}
+
+/* The list of links: sit side by side and centered */
+.main-nav ul {
+  list-style: none;            /* no bullet points */
+  margin: 0;
+  padding: 6px 10px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;             /* links move to a new line on small screens */
+  gap: 4px 18px;               /* space between rows, space between links */
+}
+
+.main-nav a {
+  color: var(--text-dark);
+  text-decoration: none;       /* no underline */
+  font-size: 15px;
+}
+
+.main-nav a:hover {
+  color: #ffffff;              /* turns white when you point at it */
+}
 
 
 
