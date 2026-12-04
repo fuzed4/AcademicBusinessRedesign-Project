@@ -1,4 +1,10 @@
-
+/*  Colors & font we reuse everywhere  */
+:root {
+  --orange-dark: #c94f0c;
+  --orange-light: #f39c12;
+  --orange-gradient: linear-gradient(to right, var(--orange-dark), var(--orange-light));
+  --text-dark: #1a1a1a;
+}
 html{
     font-family: 'Oswald', 'Times New Roman', sans-serif;
     background-image: linear-gradient(to right, rgba(255, 166, 0, 0.886), rgba(255, 0, 0, 0.815));
@@ -8,3 +14,68 @@ h1{
     background: orange;
 }
 
+
+
+
+
+
+
+
+
+/* FOOTER */
+
+.site-footer {
+  background-image: url("../pictures/carbonfiber.jpg");
+  background-size: cover;
+  border-top: 5px solid var(--orange-light);
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 20px 15px;
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0 0 15px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 25px;
+}
+
+.footer-links a {
+  color: var(--orange-light);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.disclaimer {
+  max-width: 700px;
+  margin: 0 auto 10px;
+  font-size: 13px;
+  font-family: Arial, sans-serif;   /* plain font so small text is easy to read */
+  color: #cccccc;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 12px;
+  color: #999999;
+}
+
+
+/* PHONES  */
+/* These rules only apply when the screen is 600px wide or less */
+@media (max-width: 600px) {
+  .logo {
+    height: 45px;
+    margin: 0 auto;            /* center the logo on phones */
+  }
+
+  .main-nav a {
+    font-size: 14px;
+  }
+}
