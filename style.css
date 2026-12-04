@@ -1,0 +1,10 @@
+
+html{
+    font-family: 'Oswald', 'Times New Roman', sans-serif;
+    background-image: linear-gradient(to right, rgba(255, 166, 0, 0.886), rgba(255, 0, 0, 0.815));
+}
+
+h1{
+    background: orange;
+}
+
