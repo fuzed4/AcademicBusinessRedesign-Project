@@ -1,10 +1,139 @@
-
+/*  Colors & font we reuse everywhere  */
+:root {
+  --orange-dark: #c94f0c;
+  --orange-light: #f39c12;
+  --orange-gradient: linear-gradient(to right, var(--orange-dark), var(--orange-light));
+  --text-dark: #1a1a1a;
+}
 html{
     font-family: 'Oswald', 'Times New Roman', sans-serif;
-    background-image: linear-gradient(to right, rgba(255, 166, 0, 0.886), rgba(255, 0, 0, 0.815));
 }
 
-h1{
-    background: orange;
+
+
+
+/*  BLURRED BACKGROUND  */
+/* An invisible layer that sits behind everything on the page */
+body::before {
+  content: "";                 /* required, or the layer doesn't appear */
+  position: fixed;             /* stays in place while the page scrolls over it */
+  inset: 0;                    /* stretch to all 4 edges of the screen */
+  z-index: -1;                 /* put it behind everything else */
+
+  background-image: url("../pictures/background.jpg");
+  background-size: cover;      /* fill the screen without stretching */
+  background-position: center;
+
+  filter: blur(8px) brightness(0.7);  /* blur it, and darken it a little */
+  transform: scale(1.1);       /* zoom in slightly to hide fuzzy blurred edges */
 }
 
+.header-top {
+  background-image: url("../pictures/carbonfiber.jpg");
+  background-size: cover;      /* stretch the picture to fill the box */
+  background-position: center;
+  padding: 10px 0;
+}
+
+/* Keeps the logo lined up with the page content instead of the far edge */
+.logo-link {
+  display: block;
+  max-width: 1100px;
+  margin: 0 auto;              /* centers the box */
+  padding: 0 20px;
+}
+
+.logo {
+  height: 60px;                /* width adjusts automatically */
+  display: block;
+}
+
+/* Orange navigation bar */
+.main-nav {
+  background: var(--orange-gradient);
+}
+
+/* The list of links: sit side by side and centered */
+.main-nav ul {
+  list-style: none;            /* no bullet points */
+  margin: 0;
+  padding: 6px 10px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;             /* links move to a new line on small screens */
+  gap: 4px 18px;               /* space between rows, space between links */
+}
+
+.main-nav a {
+  color: var(--text-dark);
+  text-decoration: none;       /* no underline */
+  font-size: 15px;
+}
+
+.main-nav a:hover {
+  color: #ffffff;              /* turns white when you point at it */
+}
+
+
+
+
+
+
+
+/* FOOTER */
+
+.site-footer {
+  background-image: url("../pictures/carbonfiber.jpg");
+  background-size: cover;
+  border-top: 5px solid var(--orange-light);
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 20px 15px;
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0 0 15px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 25px;
+}
+
+.footer-links a {
+  color: var(--orange-light);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.disclaimer {
+  max-width: 700px;
+  margin: 0 auto 10px;
+  font-size: 13px;
+  font-family: Arial, sans-serif;   /* plain font so small text is easy to read */
+  color: #cccccc;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 12px;
+  color: #999999;
+}
+
+
+/* PHONES  */
+/* These rules only apply when the screen is 600px wide or less */
+@media (max-width: 600px) {
+  .logo {
+    height: 45px;
+    margin: 0 auto;            /* center the logo on phones */
+  }
+
+  .main-nav a {
+    font-size: 14px;
+  }
+}
