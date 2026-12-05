@@ -2,11 +2,12 @@
 <html>
     <head>
         <meta charset="utf-8" name ="viewport" content="width = device-width, initial-scale = 1">
-        <title>Homepage</title>
+        <title>Events | Brute Force Games</title>
         <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Preconnect to Google Fonts -->
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-        <link href="style.css" rel = "stylesheet">  
+        <link href="style.css" rel = "stylesheet">
+        <link href="css/events.css" rel="stylesheet">
     </head>
     <body>
        <header class="site-header">
@@ -33,11 +34,30 @@
 
 </header>
 
+<!-- ================== EVENTS PAGE ================== -->
+<main class="events-page">
 
+  <!-- LEFT: Events card with the Google Calendar -->
+  <section class="events-card">
+    <h1 class="events-title">Events</h1>
 
+    <!-- Buttons to change the calendar view (see js/events.js) -->
+    <div class="view-buttons">
+      <button class="view-btn" data-mode="WEEK">Week</button>
+      <button class="view-btn" data-mode="MONTH">Month</button>
+      <button class="view-btn active" data-mode="AGENDA">Schedule</button>
+    </div>
 
+    <!-- The calendar link gets added by js/events.js -->
+    <iframe id="events-calendar" class="calendar" title="Brute Force Games events calendar"></iframe>
+  </section>
 
+  <!-- RIGHT: Subscribe button -->
+  <div class="subscribe-box">
+    <a id="subscribe-btn" class="subscribe-btn" href="#" target="_blank">+Subscribe to Calendar</a>
+  </div>
 
+</main>
 
     <footer class="site-footer">
   <!-- Navigation at the bottom of the page -->
@@ -58,5 +78,6 @@
   <p class="copyright">&copy; 2026 MIS 481 Student Project</p>
 
         </footer>
+        <script src="js/events.js"></script>
     </body>
 </html>
