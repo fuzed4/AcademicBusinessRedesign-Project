@@ -28,41 +28,12 @@
   margin: 10px 0 18px;
 }
 
-/* ---------- Week / Month / Schedule buttons ---------- */
-
-.view-buttons {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 12px;
-}
-
-.view-btn {
-  background: none;
-  border: 2px solid var(--orange-light);
-  color: #ffffff;
-  padding: 4px 16px;
-  font-family: inherit;        /* use Oswald instead of the browser default */
-  font-size: 15px;
-  cursor: pointer;
-}
-
-.view-btn:hover {
-  background: var(--orange-dark);
-}
-
-/* The button for the view that is showing right now */
-.view-btn.active {
-  background: var(--orange-light);
-  color: var(--text-dark);
-}
-
-/* ---------- Google Calendar ---------- */
+/* ---------- Calendar picture ---------- */
 
 .calendar {
-  width: 100%;                 /* stretches to fit the card */
-  height: 400px;
-  border: none;
-  background: #ffffff;
+  width: 100%;                 /* shrinks to fit the card on smaller screens */
+  height: auto;                /* keeps the picture from stretching */
+  display: block;
 }
 
 /* ---------- Subscribe box ---------- */
@@ -103,14 +74,6 @@
   .events-title {
     font-size: 36px;
     text-align: center;
-  }
-
-  .view-buttons {
-    justify-content: center;
-  }
-
-  .calendar {
-    height: 480px;             /* schedule view is a long list, so make it taller */
   }
 
   .subscribe-box {
