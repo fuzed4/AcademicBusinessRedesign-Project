@@ -1,0 +1,120 @@
+/* ================== EVENTS PAGE ================== */
+/* Uses the colors defined in style.css (--orange-dark, --orange-light, --text-dark) */
+
+/* Calendar card on the left, subscribe box on the right */
+.events-page {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 40px;
+  align-items: center;         /* subscribe box lines up with the middle of the card */
+}
+
+/* The big carbon fiber card */
+.events-card {
+  flex: 1;
+  max-width: 640px;
+  background-image: url("../pictures/carbonfiber.jpg");
+  background-size: cover;
+  border-top: 18px solid var(--orange-light);   /* orange bar on top, like the mockup */
+  padding: 20px 30px 40px;
+}
+
+.events-title {
+  color: #ffffff;
+  font-size: 46px;
+  font-weight: 500;
+  margin: 10px 0 18px;
+}
+
+/* ---------- Week / Month / Schedule buttons ---------- */
+
+.view-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.view-btn {
+  background: none;
+  border: 2px solid var(--orange-light);
+  color: #ffffff;
+  padding: 4px 16px;
+  font-family: inherit;        /* use Oswald instead of the browser default */
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background: var(--orange-dark);
+}
+
+/* The button for the view that is showing right now */
+.view-btn.active {
+  background: var(--orange-light);
+  color: var(--text-dark);
+}
+
+/* ---------- Google Calendar ---------- */
+
+.calendar {
+  width: 100%;                 /* stretches to fit the card */
+  height: 400px;
+  border: none;
+  background: #ffffff;
+}
+
+/* ---------- Subscribe box ---------- */
+
+.subscribe-box {
+  width: 230px;
+  background-image: url("../pictures/carbonfiber.jpg");
+  background-size: cover;
+  padding: 38px 10px;
+  text-align: center;
+}
+
+.subscribe-btn {
+  display: inline-block;
+  background: linear-gradient(to right, var(--orange-dark), var(--orange-light));
+  color: var(--text-dark);
+  text-decoration: none;
+  font-size: 21px;
+  padding: 12px 14px;
+}
+
+.subscribe-btn:hover {
+  color: #ffffff;
+}
+
+/* PHONES / SMALL SCREENS: stack the card and the subscribe box */
+@media (max-width: 700px) {
+  .events-page {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .events-card {
+    max-width: none;
+    padding: 10px 15px 20px;
+  }
+
+  .events-title {
+    font-size: 36px;
+    text-align: center;
+  }
+
+  .view-buttons {
+    justify-content: center;
+  }
+
+  .calendar {
+    height: 480px;             /* schedule view is a long list, so make it taller */
+  }
+
+  .subscribe-box {
+    width: auto;
+    padding: 20px 10px;
+  }
+}
