@@ -20,7 +20,7 @@ body::before {
   inset: 0;                    /* stretch to all 4 edges of the screen */
   z-index: -1;                 /* put it behind everything else */
 
-  background-image: url("../pictures/background.jpg");
+  background-image: url("pictures/background.jpg");
   background-size: cover;      /* fill the screen without stretching */
   background-position: center;
 
@@ -29,7 +29,7 @@ body::before {
 }
 
 .header-top {
-  background-image: url("../pictures/carbonfiber.jpg");
+  background-image: url("pictures/carbonfiber.jpg");
   background-size: cover;      /* stretch the picture to fill the box */
   background-position: center;
   padding: 10px 0;
@@ -83,7 +83,7 @@ body::before {
 /* FOOTER */
 
 .site-footer {
-  background-image: url("../pictures/carbonfiber.jpg");
+  background-image: url("pictures/carbonfiber.jpg");
   background-size: cover;
   border-top: 5px solid var(--orange-light);
   color: #ffffff;
