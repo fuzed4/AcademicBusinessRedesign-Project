@@ -7,11 +7,25 @@
 }
 html{
     font-family: 'Oswald', 'Times New Roman', sans-serif;
-    background-image: linear-gradient(to right, rgba(255, 166, 0, 0.886), rgba(255, 0, 0, 0.815));
 }
 
-h1{
-    background: orange;
+
+
+
+/*  BLURRED BACKGROUND  */
+/* An invisible layer that sits behind everything on the page */
+body::before {
+  content: "";                 /* required, or the layer doesn't appear */
+  position: fixed;             /* stays in place while the page scrolls over it */
+  inset: 0;                    /* stretch to all 4 edges of the screen */
+  z-index: -1;                 /* put it behind everything else */
+
+  background-image: url("../pictures/background.jpg");
+  background-size: cover;      /* fill the screen without stretching */
+  background-position: center;
+
+  filter: blur(8px) brightness(0.7);  /* blur it, and darken it a little */
+  transform: scale(1.1);       /* zoom in slightly to hide fuzzy blurred edges */
 }
 
 .header-top {
