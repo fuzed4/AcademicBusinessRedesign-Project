@@ -1,0 +1,83 @@
+/* ================== EVENTS PAGE ================== */
+/* Uses the colors defined in style.css (--orange-dark, --orange-light, --text-dark) */
+
+/* Calendar card on the left, subscribe box on the right */
+.events-page {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 40px;
+  align-items: center;         /* subscribe box lines up with the middle of the card */
+}
+
+/* The big carbon fiber card */
+.events-card {
+  flex: 1;
+  max-width: 640px;
+  background-image: url("../pictures/carbonfiber.jpg");
+  background-size: cover;
+  border-top: 18px solid var(--orange-light);   /* orange bar on top, like the mockup */
+  padding: 20px 30px 40px;
+}
+
+.events-title {
+  color: #ffffff;
+  font-size: 46px;
+  font-weight: 500;
+  margin: 10px 0 18px;
+}
+
+/* ---------- Calendar picture ---------- */
+
+.calendar {
+  width: 100%;                 /* shrinks to fit the card on smaller screens */
+  height: auto;                /* keeps the picture from stretching */
+  display: block;
+}
+
+/* ---------- Subscribe box ---------- */
+
+.subscribe-box {
+  width: 230px;
+  background-image: url("../pictures/carbonfiber.jpg");
+  background-size: cover;
+  padding: 38px 10px;
+  text-align: center;
+}
+
+.subscribe-btn {
+  display: inline-block;
+  background: linear-gradient(to right, var(--orange-dark), var(--orange-light));
+  color: var(--text-dark);
+  text-decoration: none;
+  font-size: 21px;
+  padding: 12px 14px;
+}
+
+.subscribe-btn:hover {
+  color: #ffffff;
+}
+
+/* PHONES / SMALL SCREENS: stack the card and the subscribe box */
+@media (max-width: 700px) {
+  .events-page {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .events-card {
+    max-width: none;
+    padding: 10px 15px 20px;
+  }
+
+  .events-title {
+    font-size: 36px;
+    text-align: center;
+  }
+
+  .subscribe-box {
+    width: auto;
+    padding: 20px 10px;
+  }
+}
