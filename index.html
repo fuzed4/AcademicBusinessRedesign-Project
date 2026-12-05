@@ -6,7 +6,8 @@
         <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Preconnect to Google Fonts -->
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-        <link href="style.css" rel = "stylesheet">  
+        <link href="style.css" rel = "stylesheet">
+        <link rel="stylesheet" href="css/slider.css">
     </head>
     <body>
        <header class="site-header">
@@ -32,7 +33,47 @@
   </nav>
 
 </header>
+<!-- ================== SLIDER SECTION ==================  -->
+<section class="slider" aria-label="New products and events">
 
+  <!-- The "window": only one slide shows through it at a time -->
+  <div class="slider-window">
+
+    <!-- The "track": all 5 slides in one long row. JavaScript slides this row left and right. -->
+    <div class="slider-track">
+      <a class="slide" href="products.html">
+        <img src="pictures/magicslide.png" alt="New Magic: The Gathering products">
+      </a>
+      <a class="slide" href="products.html">
+        <img src="pictures/pokemonslide.png" alt="New Pokemon products">
+      </a>
+      <a class="slide" href="products.html">
+        <img src="pictures/onepieceslide.png" alt="New One Piece products">
+      </a>
+      <a class="slide" href="products.html">
+        <img src="pictures/riftboundslide.png" alt="New Riftbound products">
+      </a>
+      <a class="slide" href="events.html">
+        <img src="pictures/eventsslide.png" alt="Upcoming events at Brute Force">
+      </a>
+    </div>
+
+    <!-- Left and right arrows -->
+    <button class="slider-arrow prev" aria-label="Previous slide">&#10094;</button>
+    <button class="slider-arrow next" aria-label="Next slide">&#10095;</button>
+
+  </div>
+
+  <!-- One dot per slide. The first one starts as "active". -->
+  <div class="slider-dots">
+    <button class="slider-dot active" aria-label="Go to slide 1"></button>
+    <button class="slider-dot" aria-label="Go to slide 2"></button>
+    <button class="slider-dot" aria-label="Go to slide 3"></button>
+    <button class="slider-dot" aria-label="Go to slide 4"></button>
+    <button class="slider-dot" aria-label="Go to slide 5"></button>
+  </div>
+
+</section>
 
 
 
@@ -58,5 +99,6 @@
   <p class="copyright">&copy; 2026 MIS 481 Student Project</p>
 
         </footer>
+        <script src="js/slider.js"></script>
     </body>
 </html>
