@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" name ="viewport" content="width = device-width, initial-scale = 1">
+        <title>Contact Us | Brute Force Games</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Preconnect to Google Fonts -->
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+        <link href="style.css" rel = "stylesheet">
+        <link href="css/contact.css" rel="stylesheet">
+    </head>
+    <body>
+       <header class="site-header">
+
+  <!-- Top part: carbon fiber background with the logo -->
+  <div class="header-top">
+    <a href="index.html" class="logo-link">
+      <img src="pictures/logo_bruteforcegames.png" alt="Brute Force Games logo" class="logo">
+    </a>
+  </div>
+
+  <!-- Orange navigation bar -->
+  <nav class="main-nav">
+    <ul>
+      <!-- Change each href to the page your team decides it should open -->
+      <li><a href="products.html">Magic the Gathering </a></li>
+      <li><a href="products.html">Pokemon </a></li>
+      <li><a href="products.html">All Games </a></li>
+      <li><a href="products.html">Supplies and more </a></li>
+      <li><a href="events.html">Events </a></li>
+      <li><a href="contact.html">Community </a></li>
+    </ul>
+  </nav>
+
+</header>
+
+<!-- ================== CONTACT PAGE ==================  -->
+<main class="contact-page">
+
+  <!-- LEFT COLUMN: About Us + Location/Hours -->
+  <section class="contact-card">
+    <h2 class="card-tab">About Us</h2>
+
+    <div class="card-box about-text">
+      <p>
+        Brute Force Games is a premier local game store in the heart of San Diego. Our store is a haven for
+        enthusiasts of all ages, offering a wide range of products that cater to various interests within the
+        gaming world. Whether you're into tabletop games, board games, card games, or miniature wargames,
+        Brute Force Games has something for everyone.
+      </p>
+      <p>
+        At Brute Force Games, our mission is to create a welcoming and inclusive environment for gamers of all
+        backgrounds. We strive to foster a sense of community, provide exceptional customer service, and offer a
+        diverse range of high-quality gaming products. Our goal is to be the go-to destination for gaming
+        enthusiasts in San Diego, where everyone can come together to share their passion for games. Visit us
+        today to find out why we're your new favorite local game store.
+      </p>
+    </div>
+
+    <div class="card-box info-box">
+      <h3>Location - US</h3>
+      <p>
+        3755 Murphy Canyon Road STE L, San Diego, CA 92123<br>
+        <!-- Opens Google Maps in a new tab -->
+        <a href="https://www.google.com/maps/search/?api=1&query=3755+Murphy+Canyon+Road+STE+L+San+Diego+CA+92123"
+           target="_blank" rel="noopener">View the map</a>
+      </p>
+
+      <h3>Store Hours <em>Pacific Time (US &amp; Canada)</em>:</h3>
+      <p>
+        Sunday through Thursday 12pm to 8pm<br>
+        Friday &amp; Saturday 12pm to 10pm
+      </p>
+
+      <h3>Order Pickup Hours:</h3>
+      <p>
+        Sunday through Thursday 12pm to 8pm<br>
+        Friday &amp; Saturday 12pm to 9pm
+      </p>
+    </div>
+  </section>
+
+  <!-- RIGHT COLUMN: Contact form -->
+  <section class="contact-card form-card">
+    <div class="form-top">
+      <h2 class="card-tab">Contact Us</h2>
+
+      <!-- Phone and email: clicking them opens the phone app / email app -->
+      <div class="quick-contact">
+        Phone: <a href="tel:6192305655">619-230-5655</a><br>
+        Email: <a href="mailto:CS@bruteforcemtg.com">CS@bruteforcemtg.com</a>
+      </div>
+    </div>
+
+    <!-- This is a class project, so the form doesn't send anywhere.
+         js/contact.js shows a "thank you" message instead. -->
+    <form class="contact-form" id="contact-form">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="subject">Subject:</label>
+      <select id="subject" name="subject" required>
+        <option value="" disabled selected>Select Subject</option>
+        <option>General Question</option>
+        <option>Order / Pickup</option>
+        <option>Selling Your Cards</option>
+        <option>Events &amp; Tournaments</option>
+        <option>Other</option>
+      </select>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit" class="send-btn">Send</button>
+
+      <!-- Hidden until the form is submitted -->
+      <p class="form-thanks" id="form-thanks" hidden>
+        Thanks for reaching out! We'll get back to you soon.
+      </p>
+    </form>
+  </section>
+
+</main>
+
+    <footer class="site-footer">
+  <!-- Navigation at the bottom of the page -->
+  <ul class="footer-links">
+    <li><a href="overview.html">Project Overview</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <!-- Academic-project disclaimer -->
+  <p class="disclaimer">
+    This website is an academic redesign project for MIS 481 at San Diego State University.
+    It is not the official website of Brute Force Games and is not affiliated with or endorsed by the business.
+  </p>
+
+  <p class="copyright">&copy; 2026 MIS 481 Student Project</p>
+
+        </footer>
+        <script src="js/contact.js"></script>
+    </body>
+</html>
