@@ -1,0 +1,181 @@
+/* Overview page content. Shared header and footer styling comes from style.css. */
+
+:root {
+  --overview-orange: #f28a14;
+  --overview-dark-orange: #c84d0d;
+  --overview-gold: #ffc04f;
+  --overview-ink: #171717;
+  --overview-panel: #fff7ed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 280px;
+}
+
+.overview-page {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 16px 0 34px;
+}
+
+/* Hero section: the orange content panel from the wireframe. */
+.overview-hero {
+  background: linear-gradient(
+    120deg,
+    var(--overview-dark-orange),
+    var(--overview-gold)
+  );
+  padding: clamp(28px, 6vw, 70px) clamp(22px, 8vw, 110px);
+  color: var(--overview-ink);
+  border: 1px solid #b95a13;
+  box-shadow: 0 8px 16px #33241e88;
+}
+
+.overview-content {
+  max-width: 700px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #86370c;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+
+.overview-hero h1 {
+  width: fit-content;
+  margin: 0 0 18px;
+  padding: 8px 14px;
+  background: #ffb33d;
+  font-size: clamp(25px, 4vw, 34px);
+  line-height: 1;
+}
+
+.overview-description {
+  max-width: 650px;
+  margin: 0 0 28px;
+  font-size: clamp(17px, 2.2vw, 22px);
+  line-height: 1.35;
+}
+
+.original-site-button {
+  display: inline-block;
+  border: 2px solid #ad651e;
+  border-radius: 10px;
+  padding: 13px 22px;
+  background: #c96f0d;
+  color: #000000;
+  font-size: 19px;
+  text-decoration: none;
+  text-transform: uppercase;
+  box-shadow: 0 3px 0 #7e4718;
+  transition:
+    transform 160ms ease,
+    background 160ms ease;
+}
+
+.original-site-button:hover,
+.original-site-button:focus-visible {
+  background: #ad5d0b;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Team section: four cards that remain readable on small screens. */
+.team-section {
+  margin-top: 24px;
+  padding: clamp(22px, 5vw, 42px);
+  background: var(--overview-panel);
+  border: 1px solid #d9b58e;
+  box-shadow: 0 5px 14px #33241e55;
+}
+
+.section-heading {
+  max-width: 650px;
+  margin-bottom: 22px;
+}
+
+.section-heading h2 {
+  margin: 0 0 8px;
+  color: var(--overview-dark-orange);
+  font-size: clamp(25px, 4vw, 32px);
+}
+
+.section-heading p:last-child {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.team-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 104px;
+  padding: 16px;
+  background: linear-gradient(135deg, #ffb33d, #f28a14);
+  border: 1px solid #c56a16;
+}
+
+.member-initials {
+  display: grid;
+  flex: 0 0 54px;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border: 2px solid #8e3d0d;
+  border-radius: 50%;
+  background: #fff0d2;
+  color: var(--overview-dark-orange);
+  font-size: 18px;
+}
+
+.team-card h3 {
+  margin: 0 0 4px;
+  font-size: 19px;
+}
+
+.team-card p {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.team-card p span {
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .overview-page {
+    width: 100%;
+    padding: 0 0 22px;
+  }
+
+  .overview-hero {
+    border-right: 0;
+    border-left: 0;
+    box-shadow: none;
+  }
+
+  .team-section {
+    margin-top: 12px;
+    border-right: 0;
+    border-left: 0;
+    box-shadow: none;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
