@@ -27,6 +27,7 @@ body::before {
   filter: blur(8px) brightness(0.7);  /* blur it, and darken it a little */
   transform: scale(1.1);       /* zoom in slightly to hide fuzzy blurred edges */
 }
+body { margin: 0; }
 
 .header-top {
   background-image: url("pictures/carbonfiber.jpg");
