@@ -167,6 +167,23 @@
   border-color: var(--orange-light);
   box-shadow: 0 0 0 2px rgba(243, 156, 18, 0.25);
 }
+/* Red border on a box that didn't pass the check (from Matt's validation) */
+.contact-form .invalid,
+.contact-form .invalid:focus {
+  border-color: #ff5c5c;
+  box-shadow: 0 0 0 2px rgba(255, 92, 92, 0.2);
+}
+
+/* Error message under each box (empty, so invisible, until there's an error) */
+.field-error {
+  color: #ff7b7b;              /* lighter red so it's readable on dark */
+  font-size: 13px;
+  margin: 4px 0 0 2px;
+}
+
+.field-error:empty {
+  display: none;
+}
 
 /* Orange gradient button, the main "pop" of color on this side */
 .send-btn {
