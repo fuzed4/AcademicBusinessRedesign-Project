@@ -141,6 +141,23 @@
   border-color: var(--orange-dark);
 }
 
+/* Red border on a box that didn't pass the check */
+.contact-form .invalid,
+.contact-form .invalid:focus {
+  border-color: #b00020;
+}
+
+/* Error message under each box (empty, so invisible, until there's an error) */
+.field-error {
+  color: #8a0016;
+  font-size: 13px;
+  margin: 4px 0 0 8px;
+}
+
+.field-error:empty {
+  display: none;
+}
+
 .send-btn {
   align-self: center;          /* centers the button under the form */
   margin-top: 15px;
