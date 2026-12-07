@@ -32,10 +32,10 @@
       </div>
       <nav class="main-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="products.html">Magic: The Gathering</a></li>
-          <li><a href="products.html">Pokémon</a></li>
-          <li><a href="products.html">All Games</a></li>
-          <li><a href="products.html">Supplies and more</a></li>
+          <li><a href="products.html?franchise=magic">Magic the Gathering</a></li>
+          <li><a href="products.html?franchise=pokemon">Pokemon</a></li>
+          <li><a href="products.html?franchise=all">All Games</a></li>
+          <li><a href="products.html?franchise=supplies">Supplies</a></li>
           <li><a href="events.html">Events</a></li>
           <li><a href="contact.html">Community</a></li>
         </ul>
@@ -56,7 +56,11 @@
           ><label
             ><input type="checkbox" name="franchise" value="supplies" />
             Supplies</label
-          >
+          >  
+          <label><input type="checkbox" name="franchise" value="riftbound" /> Riftbound</label>
+          <label><input type="checkbox" name="franchise" value="lorcana" /> Lorcana</label>
+          <label><input type="checkbox" name="franchise" value="onepiece" /> One Piece</label>
+</details>
         </details>
         <details open>
           <summary>Type</summary>
@@ -117,6 +121,7 @@
             >
           </div>
         </div>
+        <p class="demo-note">Demo only: the BUY button doesn't make real purchases.</p>
         <p class="results-count" id="results-count">Showing 6 products</p>
         <!-- Add or remove product cards here. Each data-* value powers the filters. -->
         <div class="product-grid" id="product-grid">
@@ -146,7 +151,7 @@
               <p class="stock in-stock">IN STOCK</p>
               <div class="card-actions">
                 <button type="button">BUY</button
-                ><button type="button">VIEW</button>
+                >
               </div>
             </div>
           </article>
@@ -173,7 +178,7 @@
               <p class="stock in-stock">IN STOCK</p>
               <div class="card-actions">
                 <button type="button">BUY</button
-                ><button type="button">VIEW</button>
+                >
               </div>
             </div>
           </article>
@@ -200,7 +205,7 @@
               <p class="stock in-stock">IN STOCK</p>
               <div class="card-actions">
                 <button type="button">BUY</button
-                ><button type="button">VIEW</button>
+                >
               </div>
             </div>
           </article>
@@ -230,7 +235,7 @@
               <p class="stock out-of-stock">NO STOCK</p>
               <div class="card-actions">
                 <button type="button" disabled>BUY</button
-                ><button type="button">VIEW</button>
+                >
               </div>
             </div>
           </article>
@@ -257,7 +262,7 @@
               <p class="stock in-stock">IN STOCK</p>
               <div class="card-actions">
                 <button type="button">BUY</button
-                ><button type="button">VIEW</button>
+                >
               </div>
             </div>
           </article>
@@ -284,7 +289,174 @@
               <p class="stock in-stock">IN STOCK</p>
               <div class="card-actions">
                 <button type="button">BUY</button
-                ><button type="button">VIEW</button>
+                >
+              </div>
+            </div>
+          </article>
+           <!-- ===== RIFTBOUND ===== -->
+          <article
+            class="product-card"
+            data-name="riftbound league of legends unleashed booster box"
+            data-franchise="riftbound"
+            data-type="sealed"
+            data-price="119.99"
+            data-rating="4.7"
+            data-stock="true"
+          >
+            <div class="product-image">
+              <img
+                src="pictures/products/riftboundunleashedboosterbox.png"
+                alt="Riftbound Unleashed booster box"
+              />
+            </div>
+            <div class="product-info">
+              <h2>Riftbound: Unleashed Booster Box</h2>
+              <div class="product-meta">
+                <strong>$119.99</strong><span class="rating">★ 4.7</span>
+              </div>
+              <p class="stock in-stock">IN STOCK</p>
+              <div class="card-actions">
+                <button type="button">BUY</button
+                >
+              </div>
+            </div>
+          </article>
+          <article
+            class="product-card"
+            data-name="riftbound league of legends radiance booster box"
+            data-franchise="riftbound"
+            data-type="sealed"
+            data-price="119.99"
+            data-rating="4.8"
+            data-stock="true"
+          >
+            <div class="product-image">
+              <img
+                src="pictures/products/riftboundradianceboosterbox.png"
+                alt="Riftbound Radiance booster box"
+              />
+            </div>
+            <div class="product-info">
+              <h2>Riftbound: Radiance Booster Box</h2>
+              <div class="product-meta">
+                <strong>$119.99</strong><span class="rating">★ 4.8</span>
+              </div>
+              <p class="stock in-stock">IN STOCK</p>
+              <div class="card-actions">
+                <button type="button">BUY</button
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== ONE PIECE ===== -->
+          <article
+            class="product-card"
+            data-name="one piece awakening of the new era op-05 booster box"
+            data-franchise="onepiece"
+            data-type="collectible"
+            data-price="999.99"
+            data-rating="4.9"
+            data-stock="true"
+          >
+            <div class="product-image">
+              <img
+                src="pictures\products\onepiececardgameawawkeningofaneweraboosterbox.png"
+                alt="One Piece Awakening of the New Era booster box"
+              />
+            </div>
+            <div class="product-info">
+              <h2>One Piece: Awakening of the New Era (OP-05) Booster Box</h2>
+              <div class="product-meta">
+                <strong>$999.99</strong><span class="rating">★ 4.9</span>
+              </div>
+              <p class="stock in-stock">IN STOCK</p>
+              <div class="card-actions">
+                <button type="button">BUY</button
+                >
+              </div>
+            </div>
+          </article>
+          <article
+            class="product-card"
+            data-name="one piece the dominance of god op-18 booster box"
+            data-franchise="onepiece"
+            data-type="sealed"
+            data-price="169.99"
+            data-rating="4.7"
+            data-stock="true"
+          >
+            <div class="product-image">
+              <img
+                src="pictures/products/onepiecedominanceofgodboosterbox.png"
+                alt="One Piece The Dominance of God booster box"
+              />
+            </div>
+            <div class="product-info">
+              <h2>One Piece: The Dominance of God (OP-18) Booster Box</h2>
+              <div class="product-meta">
+                <strong>$169.99</strong><span class="rating">★ 4.7</span>
+              </div>
+              <p class="stock in-stock">IN STOCK</p>
+              <div class="card-actions">
+                <button type="button">BUY</button
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== LORCANA ===== -->
+          <article
+            class="product-card"
+            data-name="disney lorcana hyperia city 2-player starter set"
+            data-franchise="lorcana"
+            data-type="sealed"
+            data-price="29.99"
+            data-rating="4.6"
+            data-stock="true"
+          >
+            <div class="product-image">
+              <img
+                src="pictures/products/lorcanahyperiacity2playerset.png"
+                alt="Disney Lorcana Hyperia City 2-Player Starter Set"
+              />
+            </div>
+            <div class="product-info">
+              <h2>Disney Lorcana: Hyperia City 2-Player Starter Set</h2>
+              <div class="product-meta">
+                <strong>$29.99</strong><span class="rating">★ 4.6</span>
+              </div>
+              <p class="stock in-stock">IN STOCK</p>
+              <div class="card-actions">
+                <button type="button">BUY</button
+                >
+              </div>
+            </div>
+          </article>
+          <article
+            class="product-card"
+            data-name="disney lorcana hyperia city booster box"
+            data-franchise="lorcana"
+            data-type="sealed"
+            data-price="139.99"
+            data-rating="4.8"
+            data-stock="true"
+          >
+            <div class="product-image">
+              <img
+                src="pictures/products/lorcanahyperiacityboosterbox.png"
+                alt="Disney Lorcana Hyperia City booster box"
+              />
+            </div>
+            <div class="product-info">
+              <h2>Disney Lorcana: Hyperia City Booster Box</h2>
+              <div class="product-meta">
+                <strong>$139.99</strong><span class="rating">★ 4.8</span>
+              </div>
+              <p class="stock in-stock">IN STOCK</p>
+              <div class="card-actions">
+                <button type="button">BUY</button
+                >
               </div>
             </div>
           </article>

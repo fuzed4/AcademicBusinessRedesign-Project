@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <meta charset="utf-8" name ="viewport" content="width = device-width, initial-scale = 1">
-        <title>Homepage</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Brute Force Games</title>
         <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Preconnect to Google Fonts -->
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="icon" type="image/png" href="pictures/favicon.png"> <!-- Browser tab icon -->
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
         <link href="style.css" rel = "stylesheet">
         <link rel="stylesheet" href="css/slider.css">
+        <link rel="stylesheet" href="css/game-tiles.css">
     </head>
     <body>
        <header class="site-header">
@@ -24,12 +26,12 @@
   <nav class="main-nav">
     <ul>
       <!-- Change each href to the page your team decides it should open -->
-      <li><a href="products.html">Magic the Gathering </a></li>
-      <li><a href="products.html">Pokemon </a></li>
-      <li><a href="products.html">All Games </a></li>
-      <li><a href="products.html">Supplies and more </a></li>
-      <li><a href="events.html">Events </a></li>
-      <li><a href="contact.html">Community </a></li>
+      <li><a href="products.html?franchise=magic">Magic the Gathering</a></li>
+      <li><a href="products.html?franchise=pokemon">Pokemon</a></li>
+      <li><a href="products.html?franchise=all">All Games</a></li>
+      <li><a href="products.html?franchise=supplies">Supplies</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="contact.html">Community</a></li>
     </ul>
   </nav>
 
@@ -75,7 +77,31 @@
   </div>
 
 </section>
+<section class="game-tiles" aria-label="Shop by game">
 
+<!-- Each tile is a link. The ?franchise=... part tells the Products page
+       which game was clicked, so it can open with that filter already on. -->
+  <a class="game-tile" href="products.html?franchise=magic">
+    <img src="pictures/logos/magiclogo.png" alt="Magic: The Gathering">
+  </a>
+
+  <a class="game-tile" href="products.html?franchise=pokemon">
+    <img src="pictures/logos/pokemonlogo.png" alt="Pokemon">
+  </a>
+
+  <a class="game-tile" href="products.html?franchise=riftbound">
+    <img src="pictures/logos/riftboundlogo.png" alt="Riftbound: League of Legends Trading Card Game">
+  </a>
+
+  <a class="game-tile" href="products.html?franchise=lorcana">
+    <img src="pictures/logos/lorcanalogo.png" alt="Disney Lorcana">
+  </a>
+
+  <a class="game-tile" href="products.html?franchise=onepiece">
+    <img src="pictures/logos/onepiece.png" alt="One Piece Card Game" class="logo-nudge">
+  </a>
+
+</section>
 
 
 
