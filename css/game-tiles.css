@@ -37,6 +37,10 @@
   height: 100%;
   object-fit: contain;
 }
+/* The One Piece image has extra space at the bottom, so move it down a little */
+.logo-nudge {
+  transform: translateY(8px);
+}
 
 
 /* ---------- Phones ---------- */
