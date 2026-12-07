@@ -1,0 +1,54 @@
+/* The row of tiles, lined up with the slider above it */
+.game-tiles {
+  max-width: 900px;
+  margin: 0 auto 50px;         /* 50px of space before whatever comes next */
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;             /* tiles move to a new row on small screens */
+  gap: 20px;
+}
+
+/* One tile: white square with an orange bar along the bottom */
+.game-tile {
+  flex: 0 1 150px;             /* about 150px wide, can shrink if needed */
+  aspect-ratio: 1 / 1;         /* always a perfect square */
+  display: flex;
+  align-items: center;         /* center the logo up and down */
+  justify-content: center;     /* center the logo left and right */
+  padding: 12px 12px 24px;     /* extra bottom padding so the logo clears the orange bar */
+  background: #ffffff;
+  border-bottom: 14px solid transparent;
+  border-image: var(--orange-gradient) 1;   /* orange gradient bar (color comes from style.css) */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Lift the tile up a little when you point at it */
+.game-tile:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* The logo fits inside the tile without stretching */
+.game-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+  .game-tiles {
+    gap: 12px;
+  }
+
+  /* About 3 tiles per row instead of 5 */
+  .game-tile {
+    flex-basis: 28%;
+    padding: 8px 8px 14px;
+    border-bottom-width: 10px;
+  }
+}

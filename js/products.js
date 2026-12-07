@@ -95,3 +95,25 @@ document
 document
   .querySelector("#sort-products")
   .addEventListener("change", sortProducts);
+
+
+// ---- Open the page with a game already filtered ----
+// When someone clicks a game tile on the homepage, the link looks like
+// products.html?franchise=pokemon. This reads the "pokemon" part,
+// checks the matching Franchise checkbox, and runs the filters.
+
+const linkSettings = new URLSearchParams(window.location.search);
+const linkedFranchise = linkSettings.get("franchise");   // e.g. "pokemon", or null if there isn't one
+
+if (linkedFranchise) {
+  // Find the franchise checkbox whose value matches the link
+  const matchingCheckbox = filterControls.find(function (control) {
+    return control.name === "franchise" && control.value === linkedFranchise;
+  });
+
+  // Only do something if that checkbox exists on the page
+  if (matchingCheckbox) {
+    matchingCheckbox.checked = true;
+    applyFilters();
+  }
+}
