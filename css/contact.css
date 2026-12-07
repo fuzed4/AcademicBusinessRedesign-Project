@@ -72,6 +72,20 @@
   color: var(--orange-dark);
 }
 
+/* Embedded Google Map under the address */
+.map-embed {
+  margin: 4px 0 16px;
+  border: 2px solid var(--orange-dark);
+  aspect-ratio: 16 / 9;        /* keeps the map's shape at any width */
+}
+
+.map-embed iframe {
+  display: block;
+  width: 100%;                 /* fills the box, so it shrinks on phones */
+  height: 100%;
+  border: 0;
+}
+
 /* ---------- Contact form ---------- */
 
 /* Puts the "Contact Us" tab and the phone/email box on the same row */
