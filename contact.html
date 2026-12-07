@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <meta charset="utf-8" name ="viewport" content="width = device-width, initial-scale = 1">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Contact Us | Brute Force Games</title>
         <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Preconnect to Google Fonts -->
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
         <link href="style.css" rel = "stylesheet">
         <link href="css/contact.css" rel="stylesheet">
+        <link rel="icon" type="image/png" href="pictures/favicon.png"> <!-- Browser tab icon -->
     </head>
     <body>
        <header class="site-header">
@@ -66,6 +68,17 @@
            target="_blank" rel="noopener">View the map</a>
       </p>
 
+      <!-- Small embedded Google Map of the store (no API key needed).
+           loading="lazy" waits to load it until it's scrolled into view. -->
+      <div class="map-embed">
+        <iframe
+          src="https://www.google.com/maps?q=3755+Murphy+Canyon+Road+STE+L+San+Diego+CA+92123&output=embed"
+          title="Map showing Brute Force Games at 3755 Murphy Canyon Road, San Diego"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+
       <h3>Store Hours <em>Pacific Time (US &amp; Canada)</em>:</h3>
       <p>
         Sunday through Thursday 12pm to 8pm<br>
@@ -94,15 +107,19 @@
 
     <!-- This is a class project, so the form doesn't send anywhere.
          js/contact.js shows a "thank you" message instead. -->
-    <form class="contact-form" id="contact-form">
+    <!-- novalidate turns off the browser's default popups so js/contact.js
+         can show our own error messages under each box instead -->
+    <form class="contact-form" id="contact-form" novalidate>
       <label for="name">Full Name:</label>
-      <input type="text" id="name" name="name" required>
+      <input type="text" id="name" name="name" required aria-describedby="name-error">
+      <span class="field-error" id="name-error" aria-live="polite"></span>
 
       <label for="email">Email:</label>
-      <input type="email" id="email" name="email" required>
+      <input type="email" id="email" name="email" required aria-describedby="email-error">
+      <span class="field-error" id="email-error" aria-live="polite"></span>
 
       <label for="subject">Subject:</label>
-      <select id="subject" name="subject" required>
+      <select id="subject" name="subject" required aria-describedby="subject-error">
         <option value="" disabled selected>Select Subject</option>
         <option>General Question</option>
         <option>Order / Pickup</option>
@@ -110,9 +127,11 @@
         <option>Events &amp; Tournaments</option>
         <option>Other</option>
       </select>
+      <span class="field-error" id="subject-error" aria-live="polite"></span>
 
       <label for="message">Message:</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
+      <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+      <span class="field-error" id="message-error" aria-live="polite"></span>
 
       <button type="submit" class="send-btn">Send</button>
 
