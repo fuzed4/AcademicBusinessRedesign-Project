@@ -1,89 +1,86 @@
-/* ================== EVENTS PAGE ================== */
-/* Uses the colors defined in style.css (--orange-dark, --orange-light, --text-dark) */
 
-/* Calendar card on the left, subscribe box on the right */
+/* One centered card holds everything */
 .events-page {
-  max-width: 1100px;
-  margin: 30px auto;
+  max-width: 1000px;
+  margin: 30px auto 50px;
   padding: 0 20px;
-  display: flex;
-  gap: 40px;
-  align-items: center;         /* subscribe box lines up with the middle of the card */
 }
 
-/* The big carbon fiber card */
+/* Charcoal card with a thin orange gradient bar on top (no carbon fiber) */
 .events-card {
-  flex: 1;
-  max-width: 640px;
-  background-image: url("../pictures/carbonfiber.jpg");
-  background-size: cover;
-  border-top: 18px solid var(--orange-light);   /* orange bar on top, like the mockup */
-  padding: 20px 30px 40px;
+  background: #1e1e1e;
+  border-top: 6px solid transparent;
+  border-image: var(--orange-gradient) 1;
+  padding: 24px 28px 30px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+/* Title on the left, subscribe button on the right, on the same row */
+.events-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;             /* button drops below the title on small screens */
+  gap: 12px;
+  margin-bottom: 20px;
 }
 
 .events-title {
+  margin: 0;
   color: #ffffff;
-  font-size: 46px;
+  font-size: 42px;
   font-weight: 500;
-  margin: 10px 0 18px;
 }
 
-/* ---------- Subscribe box ---------- */
-
-.subscribe-box {
-  width: 230px;
-  background-image: url("../pictures/carbonfiber.jpg");
-  background-size: cover;
-  padding: 38px 10px;
-  text-align: center;
+/* Short line under the title */
+.events-subtitle {
+  margin: 4px 0 0;
+  color: #9a9a9a;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
 }
 
 .subscribe-btn {
   display: inline-block;
-  background: linear-gradient(to right, var(--orange-dark), var(--orange-light));
-  color: var(--text-dark);
+  background: var(--orange-gradient);
+  color: #1a1a1a;
   text-decoration: none;
-  font-size: 21px;
-  padding: 12px 14px;
+  font-size: 18px;
+  padding: 10px 20px;
+  border-radius: 4px;
+  transition: filter 0.2s ease;
 }
 
 .subscribe-btn:hover {
-  color: #ffffff;
+  filter: brightness(1.15);    /* lights up a little when you point at it */
 }
 
-/* PHONES / SMALL SCREENS: stack the card and the subscribe box */
-@media (max-width: 700px) {
-  .events-page {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .events-card {
-    max-width: none;
-    padding: 10px 15px 20px;
-  }
-
-  .events-title {
-    font-size: 36px;
-    text-align: center;
-  }
-
-  .subscribe-box {
-    width: auto;
-    padding: 20px 10px;
-  }
-}
-/* The live calendar fills the card's width */
+/* ---------- Live Google Calendar ---------- */
 .calendar-embed {
   display: block;
   width: 100%;
-  height: 500px;
+  height: 550px;
   border: none;
-  background: #ffffff;
+  border-radius: 4px;
+  background: #ffffff;         /* Google's calendar is always white inside */
 }
 
+/* PHONES / SMALL SCREENS */
 @media (max-width: 700px) {
+  .events-card {
+    padding: 18px 16px 20px;
+  }
+
+  .events-title {
+    font-size: 34px;
+  }
+
+  .subscribe-btn {
+    width: 100%;               /* full-width button is easier to tap */
+    text-align: center;
+  }
+
   .calendar-embed {
-    height: 420px;
+    height: 450px;
   }
 }

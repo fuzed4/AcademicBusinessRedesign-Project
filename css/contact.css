@@ -1,97 +1,110 @@
-/* ================== CONTACT PAGE ================== */
-/* Uses the colors defined in style.css (--orange-dark, --orange-light, --text-dark) */
 
 /* Two columns side by side */
 .contact-page {
   max-width: 1100px;
-  margin: 25px auto;
+  margin: 30px auto 50px;
   padding: 0 20px;
   display: flex;
-  gap: 20px;
+  gap: 24px;
   align-items: flex-start;     /* columns don't stretch to the same height */
 }
 
-/* The big light-orange cards */
+/* The two big charcoal cards, with a thin orange gradient bar on top */
 .contact-card {
   flex: 1;                     /* both columns share the space evenly */
-  background: #ffc87a;
-  padding: 20px;
-  color: var(--text-dark);
+  background: #1e1e1e;
+  border-top: 6px solid transparent;
+  border-image: var(--orange-gradient) 1;
+  padding: 24px;
+  color: #e6e6e6;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
 }
 
-/* The form card fades into darker orange at the bottom, like the mockup */
-.form-card {
-  background: linear-gradient(to bottom, #ffc87a, var(--orange-light));
-}
-
-/* Small orange "tab" title boxes (About Us / Contact Us) */
+/* Section titles (About Us / Contact Us): white text with an orange underline */
 .card-tab {
   display: inline-block;
-  background: #ffab40;
   margin: 0 0 18px;
-  padding: 6px 60px 6px 12px;
-  font-size: 18px;
-  font-weight: 400;
+  padding-bottom: 6px;
+  border-bottom: 3px solid var(--orange-light);
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 500;
 }
 
-/* Darker orange boxes inside the left card */
+/* Slightly lighter boxes inside the left card */
 .card-box {
-  background: #ffab40;
-  padding: 12px 14px;
-  margin-bottom: 12px;
+  background: #2a2a2a;
+  border-left: 3px solid var(--orange-light);   /* small pop of orange */
+  padding: 14px 16px;
+  margin-bottom: 14px;
 }
 
 .about-text p {
   margin: 0 0 14px;
-  font-size: 13px;
-  font-weight: 300;
-  line-height: 1.3;
+  font-family: Arial, sans-serif;   /* plain font is easier to read in paragraphs */
+  font-size: 14px;
+  line-height: 1.55;
+  color: #cfcfcf;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
 }
 
 .info-box h3 {
-  margin: 18px 0 0;
+  margin: 18px 0 2px;
   font-size: 17px;
-  font-weight: 400;
+  font-weight: 500;
+  color: var(--orange-light);
 }
 
 .info-box h3:first-child {
   margin-top: 0;
 }
 
+.info-box h3 em {
+  color: #9a9a9a;
+  font-size: 14px;
+  font-weight: 300;
+}
+
 .info-box p {
-  margin: 0 0 10px;
-  font-size: 17px;
+  margin: 0 0 6px;
+  font-size: 16px;
   font-weight: 300;
 }
 
 .info-box a {
-  color: var(--text-dark);
+  color: var(--orange-light);
 }
 
 .info-box a:hover {
-  color: var(--orange-dark);
+  color: #ffffff;
 }
 
 /* ---------- Contact form ---------- */
 
-/* Puts the "Contact Us" tab and the phone/email box on the same row */
+/* Puts the "Contact Us" title and the phone/email box on the same row */
 .form-top {
   display: flex;
   align-items: flex-start;
-  gap: 25px;
+  justify-content: space-between;
+  gap: 20px;
   flex-wrap: wrap;
 }
 
 .quick-contact {
-  background: linear-gradient(to bottom, #ffab40, var(--orange-light));
-  padding: 10px 25px 8px 36px;
-  font-size: 13px;
+  background: #2a2a2a;
+  border-left: 3px solid var(--orange-light);
+  padding: 8px 16px;
+  font-size: 14px;
   font-weight: 300;
+  line-height: 1.6;
   margin-bottom: 10px;
 }
 
 .quick-contact a {
-  color: var(--text-dark);
+  color: var(--orange-light);
   text-decoration: none;
 }
 
@@ -103,29 +116,28 @@
 .contact-form {
   display: flex;
   flex-direction: column;
-  max-width: 380px;
-  padding-left: 10px;
 }
 
 .contact-form label {
-  font-size: 13px;
-  font-weight: 300;
-  margin: 12px 0 6px 8px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #bdbdbd;
+  margin: 14px 0 6px;
 }
 
 .contact-form input,
 .contact-form select,
 .contact-form textarea {
-  background: #eeeeee;
-  border: 2px solid #777777;
-  padding: 6px 10px;
+  background: #2a2a2a;
+  border: 1px solid #444444;
+  border-radius: 4px;
+  padding: 9px 12px;
+  color: #ffffff;
   font-family: inherit;        /* use Oswald instead of the browser default */
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .contact-form select {
-  font-style: italic;
-  font-weight: 300;
   cursor: pointer;
 }
 
@@ -138,30 +150,33 @@
 .contact-form select:focus,
 .contact-form textarea:focus {
   outline: none;
-  border-color: var(--orange-dark);
+  border-color: var(--orange-light);
+  box-shadow: 0 0 0 2px rgba(243, 156, 18, 0.25);
 }
 
+/* Orange gradient button, the main "pop" of color on this side */
 .send-btn {
-  align-self: center;          /* centers the button under the form */
-  margin-top: 15px;
-  background: #ffab40;
+  align-self: flex-start;
+  margin-top: 20px;
+  background: var(--orange-gradient);
   border: none;
-  padding: 8px 55px;
+  border-radius: 4px;
+  padding: 10px 50px;
   font-family: inherit;
-  font-size: 17px;
-  color: var(--text-dark);
+  font-size: 18px;
+  color: #1a1a1a;
   cursor: pointer;
+  transition: filter 0.2s ease;
 }
 
 .send-btn:hover {
-  background: var(--orange-dark);
-  color: #ffffff;
+  filter: brightness(1.15);    /* lights up a little when you point at it */
 }
 
 .form-thanks {
-  text-align: center;
-  margin: 12px 0 0;
+  margin: 14px 0 0;
   font-size: 15px;
+  color: var(--orange-light);
 }
 
 /* PHONES / SMALL SCREENS: stack the two columns */
@@ -171,8 +186,7 @@
     align-items: stretch;
   }
 
-  .contact-form {
-    max-width: none;
-    padding-left: 0;
+  .send-btn {
+    align-self: stretch;       /* full-width button is easier to tap */
   }
 }

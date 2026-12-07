@@ -37,23 +37,28 @@
 <!-- ================== EVENTS PAGE ================== -->
 <main class="events-page">
 
-  <!-- LEFT: Events card with the calendar picture -->
   <section class="events-card">
-    <h1 class="events-title">Events</h1>
 
-    <!-- Picture of the store's event calendar -->
+    <!-- Title + subscribe button on one row -->
+    <div class="events-header">
+      <div>
+        <h1 class="events-title">Events</h1>
+        <p class="events-subtitle">Tournaments, casual nights, and release events at the store.</p>
+      </div>
+      <a class="subscribe-btn"
+         href="https://calendar.google.com/calendar/render?cid=30u90o62fc9nmetui71jqslba8@group.calendar.google.com"
+         target="_blank" rel="noopener">+ Subscribe to Calendar</a>
+    </div>
+
     <!-- Live Google Calendar from the store's website, shown as a list (AGENDA) -->
-<iframe
-  class="calendar-embed"
-  src="https://calendar.google.com/calendar/embed?src=30u90o62fc9nmetui71jqslba8%40group.calendar.google.com&ctz=America%2FLos_Angeles&mode=AGENDA&color=%23F09300&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0"
-  title="Brute Force Games events calendar"
-  loading="lazy">
-</iframe>
+    <iframe
+      class="calendar-embed"
+      src="https://calendar.google.com/calendar/embed?src=30u90o62fc9nmetui71jqslba8%40group.calendar.google.com&ctz=America%2FLos_Angeles&mode=AGENDA&color=%23F09300&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0"
+      title="Brute Force Games events calendar"
+      loading="lazy">
+    </iframe>
 
-  <!-- RIGHT: Subscribe button -->
-  <div class="subscribe-box">
-    <a class="subscribe-btn" href="https://calendar.google.com/calendar/render?cid=30u90o62fc9nmetui71jqslba8@group.calendar.google.com" target="_blank">+Subscribe to Calendar</a>
-  </div>
+  </section>
 
 </main>
 
