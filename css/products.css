@@ -446,3 +446,17 @@ details input[type="checkbox"],
     grid-column: auto;
   }
 }
+/* Small demo-mode note under the search bar */
+.demo-note {
+  margin: 6px 0 4px;
+  text-align: right;           /* lines up under the search bar */
+  font: italic 11px Arial, sans-serif;
+  color: #75420e;              /* same brown as "Showing X products" */
+}
+
+/* On phones, the search bar is full width, so left-align the note */
+@media (max-width: 600px) {
+  .demo-note {
+    text-align: left;
+  }
+}
