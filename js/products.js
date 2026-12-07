@@ -117,3 +117,4 @@ if (linkedFranchise) {
     applyFilters();
   }
 }
+applyFilters();   // count the products when the page first loads
