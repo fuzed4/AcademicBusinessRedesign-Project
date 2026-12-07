@@ -82,6 +82,20 @@
   color: #ffffff;
 }
 
+/* Embedded Google Map under the address */
+.map-embed {
+  margin: 4px 0 16px;
+  border: 2px solid var(--orange-dark);
+  aspect-ratio: 16 / 9;        /* keeps the map's shape at any width */
+}
+
+.map-embed iframe {
+  display: block;
+  width: 100%;                 /* fills the box, so it shrinks on phones */
+  height: 100%;
+  border: 0;
+}
+
 /* ---------- Contact form ---------- */
 
 /* Puts the "Contact Us" title and the phone/email box on the same row */
@@ -188,5 +202,90 @@
 
   .send-btn {
     align-self: stretch;       /* full-width button is easier to tap */
+  }
+}
+
+/* ---------- Social media tabs ---------- */
+
+/* Big screens: a column of tabs stuck to the left edge, centered vertically */
+.social-bar {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;                 /* stay on top of the page content */
+}
+
+.social-bar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Each tab: an orange square with a white icon.
+   The label is hidden off to the right until the tab slides open. */
+.social-bar a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 50px;
+  height: 50px;
+  padding-left: 14px;          /* centers the 22px icon in the 50px tab */
+  box-sizing: border-box;
+  overflow: hidden;            /* hides the label while the tab is closed */
+  white-space: nowrap;
+  background: var(--orange-dark);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 0 8px 8px 0;  /* rounded on the side away from the edge */
+  box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.4);
+  transition: width 0.25s ease, background 0.25s ease;
+}
+
+.social-bar i {
+  flex-shrink: 0;
+  width: 22px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.social-label {
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+/* Hover (or tab to it with the keyboard): slide open to show the name */
+.social-bar a:hover,
+.social-bar a:focus-visible {
+  width: 150px;
+  background: var(--orange-gradient);
+}
+
+/* Smaller screens: the fixed tabs would cover the page,
+   so turn them into a centered row of rounded squares above the footer */
+@media (max-width: 1200px) {
+  .social-bar {
+    position: static;
+    transform: none;
+    margin: 0 auto 25px;
+  }
+
+  .social-bar ul {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .social-bar a {
+    border-radius: 8px;
+  }
+
+  .social-bar a:hover,
+  .social-bar a:focus-visible {
+    width: 50px;               /* don't slide open in the row layout */
   }
 }

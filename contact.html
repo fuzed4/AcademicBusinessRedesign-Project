@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <meta charset="utf-8" name ="viewport" content="width = device-width, initial-scale = 1">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Contact Us | Brute Force Games</title>
         <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Preconnect to Google Fonts -->
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
         <link href="style.css" rel = "stylesheet">
         <link href="css/contact.css" rel="stylesheet">
+        <!-- Font Awesome: free icon library, used for the social media icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+        <link rel="icon" type="image/png" href="pictures/favicon.png"> <!-- Browser tab icon -->
     </head>
     <body>
        <header class="site-header">
@@ -66,6 +70,17 @@
            target="_blank" rel="noopener">View the map</a>
       </p>
 
+      <!-- Small embedded Google Map of the store (no API key needed).
+           loading="lazy" waits to load it until it's scrolled into view. -->
+      <div class="map-embed">
+        <iframe
+          src="https://www.google.com/maps?q=3755+Murphy+Canyon+Road+STE+L+San+Diego+CA+92123&output=embed"
+          title="Map showing Brute Force Games at 3755 Murphy Canyon Road, San Diego"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+
       <h3>Store Hours <em>Pacific Time (US &amp; Canada)</em>:</h3>
       <p>
         Sunday through Thursday 12pm to 8pm<br>
@@ -94,15 +109,19 @@
 
     <!-- This is a class project, so the form doesn't send anywhere.
          js/contact.js shows a "thank you" message instead. -->
-    <form class="contact-form" id="contact-form">
+    <!-- novalidate turns off the browser's default popups so js/contact.js
+         can show our own error messages under each box instead -->
+    <form class="contact-form" id="contact-form" novalidate>
       <label for="name">Full Name:</label>
-      <input type="text" id="name" name="name" required>
+      <input type="text" id="name" name="name" required aria-describedby="name-error">
+      <span class="field-error" id="name-error" aria-live="polite"></span>
 
       <label for="email">Email:</label>
-      <input type="email" id="email" name="email" required>
+      <input type="email" id="email" name="email" required aria-describedby="email-error">
+      <span class="field-error" id="email-error" aria-live="polite"></span>
 
       <label for="subject">Subject:</label>
-      <select id="subject" name="subject" required>
+      <select id="subject" name="subject" required aria-describedby="subject-error">
         <option value="" disabled selected>Select Subject</option>
         <option>General Question</option>
         <option>Order / Pickup</option>
@@ -110,9 +129,11 @@
         <option>Events &amp; Tournaments</option>
         <option>Other</option>
       </select>
+      <span class="field-error" id="subject-error" aria-live="polite"></span>
 
       <label for="message">Message:</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
+      <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+      <span class="field-error" id="message-error" aria-live="polite"></span>
 
       <button type="submit" class="send-btn">Send</button>
 
@@ -124,6 +145,44 @@
   </section>
 
 </main>
+
+<!-- SOCIAL MEDIA TABS: stuck to the left edge on big screens,
+     a row above the footer on smaller screens (see css/contact.css).
+     Each link opens the store's real page in a new tab. -->
+<aside class="social-bar" aria-label="Brute Force Games on social media">
+  <ul>
+    <li>
+      <a href="https://www.facebook.com/bruteforcemtg" target="_blank" rel="noopener">
+        <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+        <span class="social-label">Facebook</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://twitter.com/bruteforcemtg" target="_blank" rel="noopener">
+        <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+        <span class="social-label">Twitter</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://youtube.com/@bruteforcegames" target="_blank" rel="noopener">
+        <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+        <span class="social-label">YouTube</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.instagram.com/bruteforcegames" target="_blank" rel="noopener">
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        <span class="social-label">Instagram</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://discord.gg/9qHQcXExx6" target="_blank" rel="noopener">
+        <i class="fa-brands fa-discord" aria-hidden="true"></i>
+        <span class="social-label">Discord</span>
+      </a>
+    </li>
+  </ul>
+</aside>
 
     <footer class="site-footer">
   <!-- Navigation at the bottom of the page -->
